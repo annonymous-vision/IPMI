@@ -1,5 +1,5 @@
 # IPMI annonymous
-Checkpoints will be available post decision.
+Checkpoints and OOD dataset will be available post decision.
 ## Unizip the code first
 
 Create a Python 3.10 environment with a CUDA-enabled GPU:
